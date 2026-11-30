@@ -1,0 +1,17 @@
+{
+	"name": "DozamigosSharedLootBoxes",
+	"namespace": "Dozamigos",
+	"version_number": "1.0.0",
+	"description": "Every player gets a copy of each common and legendary reward box.",
+	"website_url": "https://github.com/luanwolf/SharedLootBoxes-Dozamigos",
+	"dependencies": [],
+	"extra": {
+		"godot": {
+			"optional_dependencies": ["Oudstand-ModOptions"],
+			"incompatibilities": [],
+			"authors": ["Dozamigos"],
+			"compatible_mod_loader_version": ["6.2.0", "6.3.0"],
+			"compatible_game_version": ["1.2.0.0", "1.2.0.1", "1.2.0.2", "1.2.0.3", "1.2.0.4"]
+		}
+	}
+}
